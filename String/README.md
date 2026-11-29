@@ -37,6 +37,7 @@ Each problem includes:
 | Q19 | Excel Sheet Column Number | Easy | ✅ |
 | Q20 | Basic Calculator | Hard | ✅ |
 | Q21 | Maximum Number of Vowels in a Substring of Given Length | Medium | ✅ |
+| Q22 | Compare Version Numbers | Medium | ✅ |
 
 ---
 
@@ -144,3 +145,7 @@ Strings/
 └── Q21.Maximum_Number_Of_Vowels_In_A_Substring_Of_Given_Length/
     ├── maximum_number_of_vowels_in_a_substring_of_given_length.cpp
     └── README.md
+
+├── Q22.Compare_Version_Numbers/
+    ├── README.md
+    └── compare_version_numbers.cpp
