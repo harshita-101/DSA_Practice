@@ -40,7 +40,7 @@ This folder contains my solutions to Array problems for Data Structures and Algo
 | 24| Median of Two Sorted Array   | Hard      | ✅ |
 | 25| Sort an Array   | Medium     | ✅ |
 | 26| Product of Array Except Self | Medium | ✅ |
-
+| 27| Valid Sudoku  | Medium     | ✅ |
 
 
 ## Folder Structure
@@ -131,4 +131,7 @@ Arrays/
 ├── Q26.Product_Of_Array_Except_Self/
 │   ├── README.md
 │   └── product_of_array_except_self.cpp
+├── Q27.Valid_Sudoku/
+│   ├── README.md
+│   └── valid_sudoku.cpp
 ```
