@@ -41,6 +41,7 @@ This folder contains my solutions to Array problems for Data Structures and Algo
 | 25| Sort an Array   | Medium     | ✅ |
 | 26| Product of Array Except Self | Medium | ✅ |
 | 27| Valid Sudoku  | Medium     | ✅ |
+| 28| Concatenation of Array | Easy | ✅ |
 
 
 ## Folder Structure
@@ -134,4 +135,7 @@ Arrays/
 ├── Q27.Valid_Sudoku/
 │   ├── README.md
 │   └── valid_sudoku.cpp
+├── Q28.Concatenation_Of_Array/
+│   ├── README.md
+│   └── concatenation_of_array.cpp
 ```
