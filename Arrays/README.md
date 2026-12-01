@@ -138,4 +138,7 @@ Arrays/
 ├── Q28.Concatenation_Of_Array/
 │   ├── README.md
 │   └── concatenation_of_array.cpp
+├── Q29.Shuffle_The_Array/
+│   ├── README.md
+│   └── shuffle_the_array.cpp
 ```
