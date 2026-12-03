@@ -42,6 +42,8 @@ This folder contains my solutions to Array problems for Data Structures and Algo
 | 26| Product of Array Except Self | Medium | ✅ |
 | 27| Valid Sudoku  | Medium     | ✅ |
 | 28| Concatenation of Array | Easy | ✅ |
+| 29| Shuffle the Array | Easy | ✅ |
+| 30| How Many Numbers Are Smaller Than the Current Number | Easy | ✅ |
 
 
 ## Folder Structure
@@ -141,4 +143,7 @@ Arrays/
 ├── Q29.Shuffle_The_Array/
 │   ├── README.md
 │   └── shuffle_the_array.cpp
+├── Q30.How_Many_Numbers_Are_Smaller_Than_The_Current_Number/
+│   ├── README.md
+│   └── how_many_numbers_are_smaller_than_the_current_number.cpp
 ```
