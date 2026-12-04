@@ -37,6 +37,7 @@ This folder contains my solutions to Stack problems for Data Structures and Algo
 | 20 | Minimum Add to make Parantheses Valid | Medium | ✅ | 
 | 21 | Decode String | Medium | ✅ | 
 | 22 | Simplify Path | Medium | ✅ | 
+| 23 | Build an Array With Stack Operations | Medium | ✅ | 
 
 ## Complexity
 
@@ -115,6 +116,9 @@ Stack/
 └── Q22.Simplify_Path/
     ├── README.md
     └── simplify_path.cpp
+└── Q23.Build_An_Array_With_Stack_Operations/
+    ├── README.md
+    └── build_an_array_with_stack_operations.cpp
 ```
 
 ## Key Concepts

@@ -74,7 +74,7 @@ Each topic contains:
 | Bit Manipulation and maths| 19 | ✅ |
 | Strings | 22 | ✅ |
 | Linked List | 22 | ⏳ |
-| Stack | 22 | ⏳ |
+| Stack | 23 | ⏳ |
 | Queue | 15 | ⏳ |
 | Trees | 0 | ⏳ |
 | Graph | 0 | ⏳ |
