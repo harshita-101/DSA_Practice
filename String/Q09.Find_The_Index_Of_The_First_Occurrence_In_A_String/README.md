@@ -256,17 +256,6 @@ O(n + m)
 
 KMP is useful when efficient pattern matching is required.
 
----
-
-## Folder Structure
-
-```text
-Q9.Find_First_Occurrence/
-├── README.md
-└── find_first_occurrence.cpp
-```
-
----
 
 ## Learning Outcomes
 
