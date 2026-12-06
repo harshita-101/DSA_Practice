@@ -37,7 +37,8 @@ This folder contains my solutions to Stack problems for Data Structures and Algo
 | 20 | Minimum Add to make Parantheses Valid | Medium | ✅ | 
 | 21 | Decode String | Medium | ✅ | 
 | 22 | Simplify Path | Medium | ✅ | 
-| 23 | Build an Array With Stack Operations | Medium | ✅ | 
+| 23 | Build an Array With Stack Operations | Medium | ✅ |
+| 24 | Evaluate Reverse Polish Notation | Medium | ✅ |  
 
 ## Complexity
 
@@ -119,6 +120,9 @@ Stack/
 └── Q23.Build_An_Array_With_Stack_Operations/
     ├── README.md
     └── build_an_array_with_stack_operations.cpp
+└── Q24.Evaluate_Reverse_Polish_Notation/
+    ├── README.md
+    └── evaluate_reverse_polish_notation.cpp
 ```
 
 ## Key Concepts
