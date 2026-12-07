@@ -38,7 +38,8 @@ This folder contains my solutions to Stack problems for Data Structures and Algo
 | 21 | Decode String | Medium | ✅ | 
 | 22 | Simplify Path | Medium | ✅ | 
 | 23 | Build an Array With Stack Operations | Medium | ✅ |
-| 24 | Evaluate Reverse Polish Notation | Medium | ✅ |  
+| 24 | Evaluate Reverse Polish Notation | Medium | ✅ | 
+| 25 | Exclusive Time of Functions | Medium | ✅ | 
 
 ## Complexity
 
@@ -123,6 +124,9 @@ Stack/
 └── Q24.Evaluate_Reverse_Polish_Notation/
     ├── README.md
     └── evaluate_reverse_polish_notation.cpp
+└── Q25.Exclusive_Time_Of_Functions/
+    ├── README.md
+    └── time_of_functions.cpp
 ```
 
 ## Key Concepts
