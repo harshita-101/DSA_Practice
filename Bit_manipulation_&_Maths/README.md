@@ -25,6 +25,7 @@ This folder contains C++ solutions for Bit Manipulation problems.
 | 17 | Flipping an Image| Medium | ✅ |
 | 18 | Plus One |Medium | ✅ |
 | 19 | Fibonacci Series| Easy  | ✅ |
+| 20 | Water and Jug Problem | Medium | ✅ |
 
 ---
 
