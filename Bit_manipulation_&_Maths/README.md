@@ -26,6 +26,7 @@ This folder contains C++ solutions for Bit Manipulation problems.
 | 18 | Plus One |Medium | ✅ |
 | 19 | Fibonacci Series| Easy  | ✅ |
 | 20 | Water and Jug Problem | Medium | ✅ |
+| 21 | Fraction to Recurring Decimal | Medium | ✅ |
 
 ---
 

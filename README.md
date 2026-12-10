@@ -71,7 +71,7 @@ Each topic contains:
 |--------|----------------:|:------:|
 | Arrays | 30 | ✅ |
 | Binary Search | 21 | ✅ |
-| Bit Manipulation and maths| 20 | ✅ |
+| Bit Manipulation and maths| 21 | ✅ |
 | Strings | 22 | ✅ |
 | Linked List | 22 | ⏳ |
 | Stack | 25 | ⏳ |
