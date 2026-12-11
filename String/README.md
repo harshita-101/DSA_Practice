@@ -38,6 +38,7 @@ Each problem includes:
 | Q20 | Basic Calculator | Hard | ✅ |
 | Q21 | Maximum Number of Vowels in a Substring of Given Length | Medium | ✅ |
 | Q22 | Compare Version Numbers | Medium | ✅ |
+| Q23 | Subsequence After One Replacement | Medium | ✅ |
 
 ---
 
