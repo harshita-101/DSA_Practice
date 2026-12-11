@@ -146,6 +146,10 @@ Strings/
     ├── maximum_number_of_vowels_in_a_substring_of_given_length.cpp
     └── README.md
 
-├── Q22.Compare_Version_Numbers/
+└── Q22.Compare_Version_Numbers/
     ├── README.md
     └── compare_version_numbers.cpp
+
+└── Q23.Subsequence_After_One_Replacement/
+    ├── README.md
+    └── subsequence_after_one_replacement.cpp

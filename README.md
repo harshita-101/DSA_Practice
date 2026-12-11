@@ -72,7 +72,7 @@ Each topic contains:
 | Arrays | 30 | ✅ |
 | Binary Search | 21 | ✅ |
 | Bit Manipulation and maths| 21 | ✅ |
-| Strings | 22 | ✅ |
+| Strings | 23 | ✅ |
 | Linked List | 22 | ⏳ |
 | Stack | 25 | ⏳ |
 | Queue | 15 | ⏳ |
