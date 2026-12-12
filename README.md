@@ -69,7 +69,7 @@ Each topic contains:
 
 | Topic | Problems Solved | Status |
 |--------|----------------:|:------:|
-| Arrays | 30 | ✅ |
+| Arrays | 31 | ✅ |
 | Binary Search | 21 | ✅ |
 | Bit Manipulation and maths| 21 | ✅ |
 | Strings | 23 | ✅ |
