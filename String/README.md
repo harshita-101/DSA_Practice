@@ -39,6 +39,7 @@ Each problem includes:
 | Q21 | Maximum Number of Vowels in a Substring of Given Length | Medium | ✅ |
 | Q22 | Compare Version Numbers | Medium | ✅ |
 | Q23 | Subsequence After One Replacement | Medium | ✅ |
+| Q24 | Replace All Digits with Characters | Easy | ✅ |
 
 ---
 
@@ -154,3 +155,7 @@ Strings/
 └── Q23.Subsequence_After_One_Replacement/
     ├── README.md
     └── subsequence_after_one_replacement.cpp
+
+└── Q24.Replace_All_Digits_With_Characters/
+    ├── README.md
+    └── replace_all_digits_with_characters.cpp
