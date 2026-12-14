@@ -33,7 +33,19 @@ Given an integer array, find and return the largest element present in the array
 ```
 
 ---
+## Code
 
+int largest_element(int arr[], int n){
+    int max = arr[0];
+    for(int i=0; i<n;  i++){
+        if(arr[i] > max){
+            max  = arr[i];
+        }
+    }
+    return max;
+}
+
+---
 ## Approaches
 
 ### 1. Brute Force

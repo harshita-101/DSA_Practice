@@ -49,6 +49,30 @@ If the second largest element does not exist, return **-1**.
 ```
 
 ---
+## Code
+
+int second_largest_element(int arr[], int n){
+    int largest = arr[0];
+    int second_largest = INT_MIN;
+    bool found = false;
+    for(int i=1; i<n; i++){
+        if(arr[i] < largest && arr[i] > second_largest){
+            second_largest = arr[i];
+            found = true;
+        }
+        else if(arr[i]> largest){
+            second_largest = largest;
+            largest = arr[i];
+            found = true;
+        }
+        
+    }
+    if(!found){
+        return -1;
+    }
+    return second_largest;
+}
+---
 
 ## Approaches
 

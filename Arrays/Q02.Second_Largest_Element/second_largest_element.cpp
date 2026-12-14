@@ -24,6 +24,7 @@ int second_largest_element(int arr[], int n){
     }
     return second_largest;
 }
+
 int main(){
     int n;
     cout<<"Enter size of array: ";
