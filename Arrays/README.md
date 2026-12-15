@@ -45,6 +45,7 @@ This folder contains my solutions to Array problems for Data Structures and Algo
 | 29| Shuffle the Array | Easy | ✅ |
 | 30| How Many Numbers Are Smaller Than the Current Number | Easy | ✅ |
 | 31| Maximum Product of Three Elements After One Replacement | Medium | ✅ |
+| 32| Contains Duplicate  2  | Easy       | ✅ |
 
 
 ## Folder Structure
@@ -150,4 +151,7 @@ Arrays/
 ├── Q31.Maximum_Product_Of_Three_Elements_After_One_Replacement/
 │   ├── README.md
 │   └── maximum_product_of_three_elements_after_one_replacement.cpp
+├── Q32.Contains_Duplicate_2/
+│   ├── README.md
+│   └── contains_duplicate_2.cpp
 ```
