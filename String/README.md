@@ -40,6 +40,7 @@ Each problem includes:
 | Q22 | Compare Version Numbers | Medium | ✅ |
 | Q23 | Subsequence After One Replacement | Medium | ✅ |
 | Q24 | Replace All Digits with Characters | Easy | ✅ |
+| Q25 | Multiply Strings | Medium | ✅ |
 
 ---
 
@@ -159,3 +160,7 @@ Strings/
 └── Q24.Replace_All_Digits_With_Characters/
     ├── README.md
     └── replace_all_digits_with_characters.cpp
+
+└── Q25.Multiply_Strings/
+    ├── README.md
+    └── multiply_strings.cpp
