@@ -48,24 +48,27 @@ So, rotating by 7 places is the same as rotating by 2 places.
 ---
 ## Code
 ---
-void leftRotate(vector<int> &arr,  int d){ 
-    int n = arr.size();
-    if(n==0) return; 
-    if(d==0) return; 
 
-    d = d%n;                    
-    vector<int> temp(arr.begin(), arr.begin() + d);
+    void leftRotate(vector<int> &arr,  int d)     { 
 
-    for(int i= d; i<n; i++){
-        arr[i-d] = arr[i];
-    }
-    int j=0;
-    for(int i= n-d; i<n; i++){
-        arr[i] = temp[j];
-        j++;
-    }
-    return;
-}
+        int n = arr.size();
+        if(n==0) return; 
+        if(d==0) return;
+    
+        d = d%n;                    
+        vector<int>temp(arr.begin(),arr.begin() + d);
+
+        for(int i= d; i<n; i++){
+            arr[i-d] = arr[i];
+        }
+        int j=0;
+        for(int i= n-d; i<n; i++){
+            arr[i] = temp[j];
+            j++;
+        }
+        return;
+     }
+
 ---
 ## Approach (Better Approach)
 
