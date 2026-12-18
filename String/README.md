@@ -41,6 +41,7 @@ Each problem includes:
 | Q23 | Subsequence After One Replacement | Medium | ✅ |
 | Q24 | Replace All Digits with Characters | Easy | ✅ |
 | Q25 | Multiply Strings | Medium | ✅ |
+| Q26 | Convert a Number to Hexadecimal | Easy | ✅ |
 
 ---
 
@@ -164,3 +165,7 @@ Strings/
 └── Q25.Multiply_Strings/
     ├── README.md
     └── multiply_strings.cpp
+
+└── Q26.Convert_A_Number_To_Hexadecimal/
+    ├── README.md
+    └── convert_a_number_to_hexadecimal.cpp
