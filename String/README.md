@@ -42,6 +42,7 @@ Each problem includes:
 | Q24 | Replace All Digits with Characters | Easy | ✅ |
 | Q25 | Multiply Strings | Medium | ✅ |
 | Q26 | Convert a Number to Hexadecimal | Easy | ✅ |
+| Q27 | Check if String is a Prefix of Array | Easy | ✅ |
 
 ---
 
@@ -169,3 +170,7 @@ Strings/
 └── Q26.Convert_A_Number_To_Hexadecimal/
     ├── README.md
     └── convert_a_number_to_hexadecimal.cpp
+
+└── Q27.Check_If_String_Is_A_Prefix_Of_Array/
+    ├── README.md
+    └── check_if_string_is_a_prefix_of_array.cpp
