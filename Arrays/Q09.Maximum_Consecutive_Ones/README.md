@@ -51,7 +51,23 @@ Given a binary array, return the maximum number of consecutive `1`s present in t
 ```text
 0
 ```
-
+---
+## Code
+int maxConsecutiveOnes(vector<int> &arr){
+    int n = arr.size();
+    int count =0;
+    int maxCount =0;
+    for(int i=0; i<n; i++){
+        if(arr[i] == 1){
+            count++;
+            maxCount = max(maxCount, count);
+        }
+        else{
+            count = 0;
+        }
+    }
+    return maxCount;
+}
 ---
 
 ## Approach (Optimal Approach)

@@ -37,7 +37,16 @@ You must solve the problem in linear time and with constant extra space.
 ```text
 4
 ```
-
+---
+## Code
+int findSingleNumber(vector<int> &arr){
+    int n = arr.size();
+    int ans =0;
+    for(int i=0; i<n; i++){
+        ans = ans ^ arr[i];
+    }
+    return ans;
+}
 ---
 
 ## Brute Force Approach
