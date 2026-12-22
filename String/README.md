@@ -44,6 +44,7 @@ Each problem includes:
 | Q26 | Convert a Number to Hexadecimal | Easy | ✅ |
 | Q27 | Check if String is a Prefix of Array | Easy | ✅ |
 | Q28 | Jewels and Stones | Easy | ✅ |
+| Q29 | Zigzag Conversion | Medium | ✅ |
 
 ---
 
@@ -179,3 +180,7 @@ Strings/
 └── Q28.Jewels_And_Stones/
     ├── README.md
     └── jewels_and_stones.cpp
+
+└── Q29.Zigzag_Conversion/
+    ├── README.md
+    └── zigzag_conversion.cpp
