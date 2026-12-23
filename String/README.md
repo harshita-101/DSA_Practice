@@ -45,6 +45,7 @@ Each problem includes:
 | Q27 | Check if String is a Prefix of Array | Easy | ✅ |
 | Q28 | Jewels and Stones | Easy | ✅ |
 | Q29 | Zigzag Conversion | Medium | ✅ |
+| Q30 | Substring with Concatenation of All Words | Hard | ✅ |
 
 ---
 
@@ -184,3 +185,7 @@ Strings/
 └── Q29.Zigzag_Conversion/
     ├── README.md
     └── zigzag_conversion.cpp
+
+└── Q30.Substring_With_Concatenation_Of_All_Words/
+    ├── README.md
+    └── substring_with_concatenation_of_all_words.cpp
