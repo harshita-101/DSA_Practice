@@ -73,9 +73,10 @@ Each topic contains:
 | Binary Search | 21 | ✅ |
 | Bit Manipulation and maths| 22 | ✅ |
 | Strings | 30 | ✅ |
-| Linked List | 22 | ⏳ |
-| Stack | 25 | ⏳ |
-| Queue | 15 | ⏳ |
+| Linked List | 22 | ✅ |
+| Stack | 25 | ✅ |
+| Queue | 15 | ✅ |
+| Heap and Priority Queue | 01 | ✅ |
 | Trees | 0 | ⏳ |
 | Graph | 0 | ⏳ |
 | Dynamic Programming | 0 | ⏳ |
