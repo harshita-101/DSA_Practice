@@ -28,7 +28,7 @@ This folder contains C++ solutions for Bit Manipulation problems.
 | 20 | Water and Jug Problem | Medium | ✅ |
 | 21 | Fraction to Recurring Decimal | Medium | ✅ |
 | 22 | Bulb  Switcher | Medium | ✅ |
-
+| 23 | Traffic Signal Color | Easy  | ✅ |
 ---
 
 ## 💡 Concepts Covered
