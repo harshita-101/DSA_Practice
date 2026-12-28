@@ -46,7 +46,7 @@ Each problem includes:
 | Q28 | Jewels and Stones | Easy | ✅ |
 | Q29 | Zigzag Conversion | Medium | ✅ |
 | Q30 | Substring with Concatenation of All Words | Hard | ✅ |
-
+| Q31 | Count and Say | Medium | ✅ |
 ---
 
 ## Topics Covered
@@ -189,3 +189,7 @@ Strings/
 └── Q30.Substring_With_Concatenation_Of_All_Words/
     ├── README.md
     └── substring_with_concatenation_of_all_words.cpp
+
+└── Q31.Count_And_Say/
+    ├── README.md
+    └── count_and_say.cpp
