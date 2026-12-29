@@ -76,7 +76,7 @@ Each topic contains:
 | Linked List | 22 | ✅ |
 | Stack | 25 | ✅ |
 | Queue | 15 | ✅ |
-| Heap and Priority Queue | 2 | ✅ |
+| Heap and Priority Queue | 3 | ✅ |
 | Trees | 0 | ⏳ |
 | Graph | 0 | ⏳ |
 | Dynamic Programming | 0 | ⏳ |

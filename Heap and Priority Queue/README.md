@@ -18,6 +18,7 @@ This folder contains my solutions to Heap and Priority Queue problems for Data S
 |---|---|---|---|
 | 1 | Last Stone Weight | Easy | ✅ |
 | 2 | Relative Ranks | Easy | ✅ |
+| 3 | Ugly Number 2 | Medium | ✅ |
 
 ## Folder Structure
 
@@ -30,6 +31,9 @@ Heap_And_Priority_Queue/
 └── Q02.Relative_Ranks/
     ├── README.md
     └── relative_ranks.cpp
+└── Q03.Ugly_Number_2/
+    ├── README.md
+    └── ugly_number_2.cpp
 ```
 
 ## Important Topics to Cover
