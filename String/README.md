@@ -47,6 +47,7 @@ Each problem includes:
 | Q29 | Zigzag Conversion | Medium | ✅ |
 | Q30 | Substring with Concatenation of All Words | Hard | ✅ |
 | Q31 | Count and Say | Medium | ✅ |
+| Q32 | Kth Distinct String in an Array | Easy | ✅ |
 ---
 
 ## Topics Covered
@@ -193,3 +194,7 @@ Strings/
 └── Q31.Count_And_Say/
     ├── README.md
     └── count_and_say.cpp
+
+└── Q32.Kth_Distinct_String_In_An_Array/
+    ├── README.md
+    └── kth_distinct_string_in_an_array.cpp
