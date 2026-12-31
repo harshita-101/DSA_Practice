@@ -19,6 +19,7 @@ This folder contains my solutions to Heap and Priority Queue problems for Data S
 | 1 | Last Stone Weight | Easy | ✅ |
 | 2 | Relative Ranks | Easy | ✅ |
 | 3 | Ugly Number 2 | Medium | ✅ |
+| 4 | Take Gifts From the Richest Pile | Easy | ✅ |
 
 ## Folder Structure
 
@@ -34,6 +35,9 @@ Heap_And_Priority_Queue/
 └── Q03.Ugly_Number_2/
     ├── README.md
     └── ugly_number_2.cpp
+└── Q04.Take_Gifts_From_The_Richest_Pile/
+    ├── README.md
+    └── take_gifts_from_the_richest_pile.cpp
 ```
 
 ## Important Topics to Cover
