@@ -48,6 +48,7 @@ Each problem includes:
 | Q30 | Substring with Concatenation of All Words | Hard | ✅ |
 | Q31 | Count and Say | Medium | ✅ |
 | Q32 | Kth Distinct String in an Array | Easy | ✅ |
+| Q33 | Second Largest digit in a String | Easy | ✅ |
 ---
 
 ## Topics Covered
@@ -198,3 +199,7 @@ Strings/
 └── Q32.Kth_Distinct_String_In_An_Array/
     ├── README.md
     └── kth_distinct_string_in_an_array.cpp
+
+└── Q33.Second_Largest_Digit_In_A_String/
+    ├── README.md
+    └── second_largest_digit_in_a_string.cpp
